@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hola 👋
+Soy estudiante interesado en el área de la tecnología, especialmente en el desarrollo de software y las redes. Tengo conocimientos en diferentes lenguajes y herramientas como **C#**, **HTML**, **lenguaje ensamblador**, **SQL** y **Cisco Packet Tracer**.
+
+Me interesa aprender cómo funcionan los sistemas desde el desarrollo de aplicaciones hasta la estructura de las redes y el manejo de bases de datos. Busco seguir desarrollando mis habilidades para crear soluciones tecnológicas y mejorar mis conocimientos en programación y redes.
+
 
 <!--
 **Alberto-medin/alberto-medin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
